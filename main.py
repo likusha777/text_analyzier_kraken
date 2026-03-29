@@ -2,6 +2,7 @@ text = input("введите текст: ")
 words = text.split()
 avg_len = sum(len(word) for word in text.split()) / len(text.split())
 
+print('........................')
 print(f"длина текста {len(text)}")
 print('........................')
 print(f"кол-во слов {len(words)}")
